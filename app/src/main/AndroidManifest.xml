@@ -1,7 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+    <permission
+        android:name="com.example.studentorganizer.permission.ACCESS_TASKS"
+        android:label="Access Student Organizer tasks"
+        android:protectionLevel="normal" />
 
+    <queries>
+        <package android:name="com.example.smart_study_planner" />
+    </queries>
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -21,6 +28,11 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <provider
+            android:name=".provider.TasksProvider"
+            android:authorities="com.example.studentorganizer.provider"
+            android:exported="true"
+            android:permission="com.example.studentorganizer.permission.ACCESS_TASKS" />
     </application>
 
 </manifest>

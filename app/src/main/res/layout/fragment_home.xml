@@ -384,6 +384,14 @@
                         android:textColor="?attr/colorOnSurfaceVariant" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
+            <!--flutter button-->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnStudyPlanner"
+                style="@style/Widget.Material3.Button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="@string/home_study_planner" />
 
         </LinearLayout>
     </ScrollView>

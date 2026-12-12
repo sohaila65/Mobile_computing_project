@@ -15,6 +15,8 @@ import com.example.studentorganizer.ui.tasks.TaskFormat
 import com.example.studentorganizer.ui.timetable.TimetableFormat
 import java.text.DateFormatSymbols
 import java.util.Calendar
+import android.widget.Toast
+import com.example.studentorganizer.ui.home.HomeIntents
 
 class HomeFragment : Fragment(R.layout.fragment_home) {
     private var _binding: FragmentHomeBinding? = null
@@ -33,6 +35,19 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         binding.notesFragment.setOnClickListener { goTo(R.id.notesFragment) }
         binding.coursesFragment.setOnClickListener { goTo(R.id.coursesFragment) }
         binding.cardProgress.setOnClickListener { goTo(R.id.tasksFragment) }
+
+        binding.btnStudyPlanner.setOnClickListener {
+            val intent = HomeIntents.studyPlanner(requireContext())
+            if (intent != null) {
+                startActivity(intent)
+            } else {
+                Toast.makeText(
+                    requireContext(),
+                    R.string.home_study_planner_missing,
+                    Toast.LENGTH_LONG
+                ).show()
+            }
+        }
 
         viewModel.state.observe(viewLifecycleOwner) { state ->
             latest = state

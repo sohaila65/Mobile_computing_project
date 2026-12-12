@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="home_greeting_morning">Good morning</string>
-    <string name="home_greeting_afternoon">Good afternoon</string>
-    <string name="home_greeting_evening">Good evening</string>
+    <string name="home_greeting_morning">Good Morning</string>
+    <string name="home_greeting_afternoon">Good Afternoon</string>
+    <string name="home_greeting_evening">Good Evening</string>
     <string name="home_subtitle">Here is your day at a glance</string>
 
     <string name="home_stat_tasks">Open tasks</string>
@@ -35,4 +35,8 @@
     <string name="home_progress_percent">%1$d%%</string>
     <string name="home_progress_caption">%1$d of %2$d tasks completed</string>
     <string name="home_progress_empty">No tasks yet</string>
+
+    <!--flutter button-->
+    <string name="home_study_planner">Open Today\'s Planning</string>
+    <string name="home_study_planner_missing">Install the Planning app first</string>
 </resources>
