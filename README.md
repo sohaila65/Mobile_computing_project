@@ -4,12 +4,14 @@ A mobile Student Organizer and productivity application developed as a Mobile Co
 ## Screenshots
 
 ### Flutter planner
-| Pending tasks | My daily plan | Focus mode |
+| Pending tasks | Daily plan | Focus mode |
 |---------------|---------------|------------|
 | <img src="docs/screenshots/flutter/pendingTasks.jpeg" width="220"> | <img src="docs/screenshots/flutter/dailyPlan.jpeg" width="220"> | <img src="docs/screenshots/flutter/focusMode.jpeg" width="220"> |
 
 ### UI tests (Espresso)
-<img src="docs/screenshots/uiTests/classesUITest.png" width="500"> <img src="docs/screenshots/uiTests/packagesUITest.png" width="500">
+| classes | packages |
+|---------------|---------------|
+| <img src="docs/screenshots/uiTests/classesUITest.png" width="500"> | <img src="docs/screenshots/uiTests/packagesUITest.png" width="500"> |
 
 ## How to run
 1. Run Student Organizer:
