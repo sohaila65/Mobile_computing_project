@@ -51,7 +51,7 @@ dependencies {
     testImplementation("org.mockito.kotlin:mockito-kotlin:5.2.1")
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
-
+    androidTestImplementation("androidx.test:rules:1.6.1")
 
     // Room (database)
     implementation(libs.androidx.room.runtime)
