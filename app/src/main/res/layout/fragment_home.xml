@@ -53,7 +53,7 @@
 
                 <!--tasks box-->
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@+id/tasksFragment"
+                    android:id="@+id/cardTasks"
                     style="@style/Widget.Material3.CardView.Filled"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -88,7 +88,7 @@
 
                 <!--courses box-->
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@+id/coursesFragment"
+                    android:id="@+id/cardCourses"
                     style="@style/Widget.Material3.CardView.Filled"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
@@ -124,7 +124,7 @@
 
                 <!--notes box-->
                 <com.google.android.material.card.MaterialCardView
-                    android:id="@+id/notesFragment"
+                    android:id="@+id/cardNotes"
                     style="@style/Widget.Material3.CardView.Filled"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"

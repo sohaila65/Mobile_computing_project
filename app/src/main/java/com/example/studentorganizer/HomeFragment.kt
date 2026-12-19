@@ -31,9 +31,9 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         _binding = FragmentHomeBinding.bind(view)
         binding.btnViewTasks.setOnClickListener { goTo(R.id.tasksFragment) }
         binding.btnViewTimetable.setOnClickListener { goTo(R.id.timetableFragment) }
-        binding.tasksFragment.setOnClickListener { goTo(R.id.tasksFragment) }
-        binding.notesFragment.setOnClickListener { goTo(R.id.notesFragment) }
-        binding.coursesFragment.setOnClickListener { goTo(R.id.coursesFragment) }
+        binding.cardTasks.setOnClickListener { goTo(R.id.tasksFragment) }
+        binding.cardNotes.setOnClickListener { goTo(R.id.notesFragment) }
+        binding.cardCourses.setOnClickListener { goTo(R.id.coursesFragment) }
         binding.cardProgress.setOnClickListener { goTo(R.id.tasksFragment) }
 
         binding.btnStudyPlanner.setOnClickListener {
