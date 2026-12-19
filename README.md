@@ -4,7 +4,7 @@ A mobile Student Organizer and productivity application developed as a Mobile Co
 ## Screenshots
 ### Student Organizer
 | Home | Tasks | Courses | Timetable | Notes |
-|---------------|---------------|------------|---------------|------------|
+|--------------|--------------|--------------|--------------|--------------|
 | <img src="docs/screenshots/android/home.jpeg" width="220"> | <img src="docs/screenshots/android/tasks.jpeg" width="220"> | <img src="docs/screenshots/android/courses.jpeg" width="220"> | <img src="docs/screenshots/android/timetable.jpeg" width="220"> | <img src="docs/screenshots/android/notes.jpeg" width="220"> |
 
 ### Flutter planner
