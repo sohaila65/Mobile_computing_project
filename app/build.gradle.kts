@@ -1,9 +1,20 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
 
     alias(libs.plugins.ksp)
 
 }
+
+// Gemini API key: read from local.properties (never committed to git).
+// Add a line like   GEMINI_API_KEY=your_real_key   to local.properties, then sync + rebuild.
+val localProperties = Properties().apply {
+    val file = rootProject.file("local.properties")
+    if (file.exists()) file.inputStream().use { load(it) }
+}
+val geminiApiKey: String = localProperties.getProperty("GEMINI_API_KEY")?.trim()
+    ?.takeIf { it.isNotEmpty() } ?: "YOUR_GEMINI_API_KEY_HERE"
 
 android {
     namespace = "com.example.studentorganizer"
@@ -17,6 +28,8 @@ android {
         targetSdk = 37
         versionCode = 1
         versionName = "1.0"
+
+        buildConfigField("String", "GEMINI_API_KEY", "\"$geminiApiKey\"")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
@@ -36,6 +49,7 @@ android {
 
     buildFeatures {
         viewBinding = true
+        buildConfig = true
     }
 
 }

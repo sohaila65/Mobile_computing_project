@@ -43,6 +43,16 @@
                 android:textColor="?attr/colorOnSurfaceVariant"
                 tools:text="Thursday, 19 November" />
 
+            <!--AI assistant button-->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAiAssistant"
+                style="@style/Widget.Material3.Button.TonalButton.Icon"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/home_ai_assistant"
+                app:icon="@drawable/ic_ai_assistant" />
+
             <!-- horizontal boxes (summary) -->
             <LinearLayout
                 android:layout_width="match_parent"

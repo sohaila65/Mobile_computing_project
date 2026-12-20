@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Needed to reach the Gemini API for the Student Assistant chat -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
     <permission
         android:name="com.example.studentorganizer.permission.ACCESS_TASKS"
         android:label="Access Student Organizer tasks"
