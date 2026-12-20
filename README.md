@@ -17,6 +17,28 @@ A mobile Student Organizer and productivity application developed as a Mobile Co
 |---------------|---------------|
 | <img src="docs/screenshots/uiTests/classesUITest.png" width="500"> | <img src="docs/screenshots/uiTests/packagesUITest.png" width="500"> |
 
+## AI Student Assistant (Gemini)
+An AI chat inside Student Organizer (Home -> "Ask the Student Assistant"). It knows the student's courses, tasks, timetable and notes (read live from Room) and answers in the language the student writes in.
+
+**Set up the API key**
+1. Get a free key at https://aistudio.google.com/apikey
+2. Open `local.properties` (project root, same folder as `settings.gradle.kts`) and add:
+   `GEMINI_API_KEY=your_real_key`
+   (see `local.properties.example`; the file is git-ignored so the key is never committed)
+3. Sync Gradle and run the app again.
+
+Until a key is added the chat opens normally and shows a "not set up yet" message.
+To use another model, change `GeminiConfig.MODEL` in `ai/GeminiClient.kt`.
+
+| File (`app/src/main/java/com/example/studentorganizer/`) | Purpose |
+|---|---|
+| `ai/GeminiClient.kt` | REST call to Gemini + error mapping |
+| `ai/StudentAssistantPrompt.kt` | System Prompt (Student Assistant role and rules) |
+| `ai/StudyContextBuilder.kt` | Builds the live data snapshot sent with each question |
+| `ai/ChatViewModel.kt` | Chat state, history, Loading and Errors |
+| `ai/ChatAdapter.kt`, `ai/SimpleMarkdown.kt` | Message bubbles (user / assistant / loading / error) |
+| `AiChatFragment.kt` | Chat screen |
+
 ## How to run
 1. Run Student Organizer:
 - sync

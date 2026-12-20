@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ai_title">Student Assistant</string>
+    <string name="ai_subtitle">Powered by Gemini</string>
+    <string name="ai_back">Back</string>
+    <string name="ai_clear_chat">Clear chat</string>
+    <string name="ai_send">Send</string>
+    <string name="ai_retry">Try again</string>
+    <string name="ai_thinking">Thinking&#8230;</string>
+    <string name="ai_input_hint">Ask about your studies&#8230;</string>
+
+    <string name="ai_empty_title">How can I help you study?</string>
+    <string name="ai_empty_body">I can see your courses, tasks, timetable and notes, so ask me anything about them.</string>
+
+    <!-- Suggestion chips (these exact texts are sent as the question) -->
+    <string name="ai_suggest_today">What do I have to do today?</string>
+    <string name="ai_suggest_plan">Help me plan my week</string>
+    <string name="ai_suggest_deadlines">Which deadlines are closest?</string>
+    <string name="ai_suggest_notes">Summarize my notes</string>
+    <string name="ai_suggest_tips">Give me study tips</string>
+
+    <!-- Home entry point -->
+    <string name="home_ai_assistant">Ask the Student Assistant</string>
+
+    <!-- Errors -->
+    <string name="ai_error_missing_key">The AI is not set up yet. Add your Gemini API key (GEMINI_API_KEY in local.properties) and rebuild the app.</string>
+    <string name="ai_error_invalid_key">The Gemini API key was rejected. Check that GEMINI_API_KEY in local.properties is correct and allowed to use the Gemini API.</string>
+    <string name="ai_error_no_internet">Can\'t reach the AI. Please check your internet connection and try again.</string>
+    <string name="ai_error_timeout">The AI took too long to answer. Please try again.</string>
+    <string name="ai_error_rate_limit">Too many requests right now (or the free quota is used up). Wait a moment and try again.</string>
+    <string name="ai_error_safety">The AI could not answer that question. Try rephrasing it.</string>
+    <string name="ai_error_empty">The AI sent an empty answer. Please try again.</string>
+    <string name="ai_error_model">The configured Gemini model is not available. Change GeminiConfig.MODEL to a model your key can use.</string>
+    <string name="ai_error_server">The AI service is having problems. Please try again in a moment.</string>
+    <string name="ai_error_unknown">Something went wrong. Please try again.</string>
+</resources>

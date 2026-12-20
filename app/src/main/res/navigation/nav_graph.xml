@@ -24,4 +24,7 @@
     <fragment android:id="@+id/notesFragment"
         android:name="com.example.studentorganizer.NotesFragment"
         android:label="Notes" tools:layout="@layout/fragment_notes"/>
+    <fragment android:id="@+id/aiChatFragment"
+        android:name="com.example.studentorganizer.AiChatFragment"
+        android:label="Student Assistant" tools:layout="@layout/fragment_ai_chat"/>
 </navigation>

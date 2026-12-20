@@ -35,6 +35,7 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         binding.cardNotes.setOnClickListener { goTo(R.id.notesFragment) }
         binding.cardCourses.setOnClickListener { goTo(R.id.coursesFragment) }
         binding.cardProgress.setOnClickListener { goTo(R.id.tasksFragment) }
+        binding.btnAiAssistant.setOnClickListener { goTo(R.id.aiChatFragment) }
 
         binding.btnStudyPlanner.setOnClickListener {
             val intent = HomeIntents.studyPlanner(requireContext())
