@@ -33,3 +33,32 @@ A mobile Student Organizer and productivity application developed as a Mobile Co
 - start "app\build\reports\androidTests\connected\debug\index.html"
 after test student organizer deleted,
 so delete flutter app and rerun (step 1 & 2).
+### Unit Tests (JUnit & Mockito)
+
+Unit tests were added to verify the business rules and repository operations of the Student Organizer application.
+
+#### Test Screenshots
+
+| Test 1 | Test 2 |
+|---|---|
+| <img src="docs/screenshots/unitTests/test.png" width="400"> | <img src="docs/screenshots/unitTests/test2.png" width="400"> |
+
+| Test 3 | Test 4 |
+|---|---|
+| <img src="docs/screenshots/unitTests/test3.png" width="400"> | <img src="docs/screenshots/unitTests/test4.png" width="400"> |
+
+| Test 5 | Test 6 |
+|---|---|
+| <img src="docs/screenshots/unitTests/test5.png" width="400"> | <img src="docs/screenshots/unitTests/test6.png" width="400"> |
+
+#### Test Execution
+
+<img src="docs/screenshots/unitTests/test7.png" width="600">
+
+Run the unit tests using:
+
+```bash
+.\gradlew.bat :app:testDebugUnitTest
+```
+
+All unit tests passed successfully.
