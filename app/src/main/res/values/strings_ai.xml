@@ -32,5 +32,30 @@
     <string name="ai_error_empty">The AI sent an empty answer. Please try again.</string>
     <string name="ai_error_model">The configured Gemini model is not available. Change GeminiConfig.MODEL to a model your key can use.</string>
     <string name="ai_error_server">The AI service is having problems. Please try again in a moment.</string>
+    <string name="ai_error_max_steps">I stopped after too many steps without finishing. Please try a simpler or more specific request.</string>
+    <string name="ai_error_repeated_call">I stopped because I kept repeating the same action. Please try rephrasing your request.</string>
     <string name="ai_error_unknown">Something went wrong. Please try again.</string>
+
+    <!-- Agent controls, confirmations & status -->
+    <string name="ai_stop">Stop</string>
+    <string name="ai_undo">Undo</string>
+    <string name="ai_status_undone">%1$s (undone)</string>
+    <string name="ai_status_stopped">Stopped.</string>
+    <string name="ai_tool_get_tasks">Checking your tasks&#8230;</string>
+    <string name="ai_tool_get_courses">Checking your courses&#8230;</string>
+    <string name="ai_tool_get_timetable">Checking your timetable&#8230;</string>
+    <string name="ai_tool_add_task">Adding task&#8230;</string>
+    <string name="ai_tool_complete_task">Updating task&#8230;</string>
+    <string name="ai_tool_delete_task">Deleting task&#8230;</string>
+    <string name="ai_tool_add_timetable">Adding class to timetable&#8230;</string>
+    <string name="ai_tool_generic">Working&#8230;</string>
+
+    <string name="ai_confirm_title">Confirm action</string>
+    <string name="ai_confirm_delete">Confirm</string>
+    <string name="ai_confirm_cancel">Cancel</string>
+
+    <string name="ai_action_log">Action log</string>
+    <string name="ai_action_log_title">Agent action log</string>
+    <string name="ai_action_log_empty">No actions taken yet in this chat.</string>
+    <string name="ai_action_log_close">Close</string>
 </resources>

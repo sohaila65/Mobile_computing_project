@@ -63,6 +63,8 @@ dependencies {
 
     testImplementation(libs.junit)
     testImplementation("org.mockito.kotlin:mockito-kotlin:5.2.1")
+    // Test-only: Android's org.json stubs throw in plain JVM unit tests.
+    testImplementation("org.json:json:20261213")
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
     androidTestImplementation("androidx.test:rules:1.6.1")
