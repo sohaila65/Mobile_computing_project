@@ -2,6 +2,12 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto">
     <item
+        android:id="@+id/action_log"
+        android:icon="@drawable/ic_history"
+        android:title="@string/ai_action_log"
+        app:iconTint="?attr/colorOnSurface"
+        app:showAsAction="ifRoom" />
+    <item
         android:id="@+id/action_clear_chat"
         android:icon="@drawable/ic_delete"
         android:title="@string/ai_clear_chat"
